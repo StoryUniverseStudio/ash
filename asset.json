@@ -1,21 +1,15 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
   "schema": 1,
   "name": "ash",
   "title": "Ash",
   "description": "Soft grey wood ash for Blender and Cycles.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "type": "material",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/ash",
-  "tags": [
-    "ash",
-    "campfire",
-    "fireplace",
-    "powder"
-  ],
+  "tags": ["ash", "campfire", "fireplace", "powder"],
   "thumbnail": "images/thumbnail.jpg",
-  "blender": {
-    "tested": "5.3"
-  }
+  "blender": {"tested": "5.3"},
+  "interface": {"offers": [{"name": "Ash", "kind": "material", "file": "Ash.blend", "attributes": ["fade", "soot"]}]}
 }
